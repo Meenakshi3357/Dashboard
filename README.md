@@ -78,7 +78,8 @@ With optimized marketing, FNP can significantly increase future revenue.
 ---
 
 ## Dashboard Preview
-![Dashboard Screenshot](Dashboard Screenshot.png)
+![Dashboard Screenshot](dashboard.png)
+
 
 
 
